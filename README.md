@@ -9,9 +9,9 @@ This repository uses observed HS 1992 merchandise trade for 20 economies from 20
 Use Python 3.12. Place the four CSV files together in data/ or beside the scripts. Run from the repository root.
 
 ```bash
-python -m pip install -r requirements-hs92.txt
-python trade_analysis.py
-python trade_benchmark.py
+python -m pip install -r requirements.txt
+python analysis.py
+python benchmark.py
 ```
 
 The benchmark is optional and uses the resource module on Linux or macOS. Both scripts can also run directly in VS Code. No internet access is needed after package installation. Output files go to results/. The implementation and documentation were prepared with AI assistance.
